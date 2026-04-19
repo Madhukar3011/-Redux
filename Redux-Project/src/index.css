@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #222;
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    margin-top: 5px;
+    margin-left: 94px;
+    font-size:50px ;
+    color: aliceblue;
+    
+}
+
+button{
+    padding: 10px 15px;
+    margin: 7px;
+    background-color: rgb(46, 233, 233);
+    color: black;
+    border-radius: 5px;
+}
+
+button:active{
+    background-color: #be2f91; /* Style applied while pressed */
+    color: white;
+    transform: scale(0.95);
+}
+
+input{
+    padding: 10px 15px;
+    margin: 7px;
+    border: 2px solid whitesmoke ;
+    border-radius: 5px;
+    color: aliceblue;
+}
